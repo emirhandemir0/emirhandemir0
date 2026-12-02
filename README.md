@@ -64,3 +64,4 @@
 | [`unity-inventory-economy-kit`](https://github.com/emirhandemir0/unity-inventory-economy-kit) | Motor bağımsız envanter, cüzdan ve dinamik fiyatlama çekirdeği + Unity adaptörleri | `C#`, `.NET`, `Unity ScriptableObject`, `xUnit` |
 | [`php-secure-panel-starter`](https://github.com/emirhandemir0/php-secure-panel-starter) | PDO, bcrypt, CSRF/XSS korumalı ve KVKK loglu aday onay panel şablonu | `PHP 8`, `PDO (MySQL/SQLite)`, `RBAC`, `GitHub Actions` |
 | [`flutter-wellness-ui-kit`](https://github.com/emirhandemir0/flutter-wellness-ui-kit) | Material 3 hareket özeti, ROM açı takipçisi ve birim/widget testli mobil UI kiti | `Flutter`, `Dart 3`, `Material 3`, `flutter_test` |
+| [`staj-mulakat-pratikleri`](https://github.com/emirhandemir0/staj-mulakat-pratikleri) | Testli SQL (JOIN/Window), Python ve C# teknik mülakat çözümleri | `SQL`, `Python`, `C# (.NET 10)`, `Pytest`, `xUnit` |
