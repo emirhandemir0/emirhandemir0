@@ -62,3 +62,5 @@
 | [`taskflow-dotnet-react`](https://github.com/emirhandemir0/taskflow-dotnet-react) | JWT kimlik doğrulamalı proje ve Kanban görev yönetimi uygulaması | `ASP.NET Core`, `EF Core SQLite`, `React`, `Vite`, `xUnit` |
 | [`medguide-fastapi-starter`](https://github.com/emirhandemir0/medguide-fastapi-starter) | Kural tabanlı acil tarama ve kaynak atıflı TF-IDF rehber arama API'si | `Python`, `FastAPI`, `Pydantic v2`, `SQLite`, `Pytest` |
 | [`unity-inventory-economy-kit`](https://github.com/emirhandemir0/unity-inventory-economy-kit) | Motor bağımsız envanter, cüzdan ve dinamik fiyatlama çekirdeği + Unity adaptörleri | `C#`, `.NET`, `Unity ScriptableObject`, `xUnit` |
+| [`php-secure-panel-starter`](https://github.com/emirhandemir0/php-secure-panel-starter) | PDO, bcrypt, CSRF/XSS korumalı ve KVKK loglu aday onay panel şablonu | `PHP 8`, `PDO (MySQL/SQLite)`, `RBAC`, `GitHub Actions` |
+| [`flutter-wellness-ui-kit`](https://github.com/emirhandemir0/flutter-wellness-ui-kit) | Material 3 hareket özeti, ROM açı takipçisi ve birim/widget testli mobil UI kiti | `Flutter`, `Dart 3`, `Material 3`, `flutter_test` |
